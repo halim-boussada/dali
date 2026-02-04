@@ -1,0 +1,1 @@
+- could you just redisign the projects page and make it better and remove the perpul color please also remove the emojis and make icons you can install lucid react
